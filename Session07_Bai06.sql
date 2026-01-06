@@ -1,6 +1,6 @@
-drop database if exists ss7_ex5;
-create database ss7_ex5;
-use ss7_ex5;
+drop database if exists ss7_ex6;
+create database ss7_ex6;
+use ss7_ex6;
 
 create table customers(
 	customer_id int primary key,
